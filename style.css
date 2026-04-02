@@ -1,0 +1,180 @@
+.app-container{
+    width: 550px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.app-container .button-box{
+    
+    text-align: center;
+    display: flex;
+    justify-content: center;
+   
+}
+
+.btn-start{
+    display: none;
+    color: black !important;
+    background: #FFD33D !important;
+  
+}
+
+.app-container .quiz-box{
+    display: none;
+}
+
+#header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0E1453;
+}
+
+#header #title{
+    color: #fff;
+}
+
+.time{
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 15px;
+    border-radius: 5px;
+    padding: 5px;
+    gap: 3px;
+}
+
+.time .time-text{
+    color: black;
+    font-weight: 700;
+    font-size: 16px;
+    
+    min-width: 80px;
+}
+
+.time .time-second{
+    color: #fff;
+    background: #0E1453;
+    border-radius: 3px;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    
+}
+
+.option-list{
+    padding: 18px 15px;
+}
+
+.option-list .option{
+    border: 1px solid #151D3B;
+    padding: 8px 15px;
+    font-size: 16px;
+    margin-bottom: 3px;
+    border-radius: 5px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.option-list .option:hover{
+    color: #112B2C;
+      background: #FFD33D;
+}
+
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer .question-counter{
+    background: #0E1453;
+    border-radius: 5px;
+    padding: 5px;
+    font-weight: 500;
+    color: #fff;
+}
+
+.footer .btn-next{
+    background: #0E1453;
+    color: #fff;
+    padding: 5px;
+    border-radius: 5px;
+
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.3s ease;
+}
+
+.footer .btn-next.show{
+    opacity: 1;
+    transform: scale(1);
+}
+
+.score-box{
+    display: none;
+}
+
+.score-box .card{
+    text-align: center;
+}
+
+.score-box .card i{
+    font-size: 60px;
+    color: #FFDD45;
+    
+}
+
+.score-box .btn-replay{
+    margin-bottom: 5px;
+}
+
+.score-box .score-text{
+    margin-bottom: 8px;
+}
+
+.active{
+    display: block !important;
+    justify-content: center;
+}
+
+.correct{
+    background-color: #008000;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.Incorrect{
+    background: #9c1a15;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.disable{
+    pointer-events: none;
+}
+
+.timeup {
+    background-color: #FFD33D !important;
+    color: #9c1a15 !important;  /* kırmızı yazı sarı üstünde görünür */
+    font-weight: bold !important;
+}
+
+.timeup .time-second {
+    background: #9c1a15 !important;
+    color: #fff !important;
+}
+
